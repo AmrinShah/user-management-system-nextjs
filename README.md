@@ -61,24 +61,28 @@ Users can be **created, viewed, updated, and deleted** via a clean admin dashboa
 ## Getting Started (Setup Steps)
 
 ### 1. Clone the repository
-git clone https://github.com/AmrinShah/user-management-system-nextjs.git
 
-### 2. Install dependencies
+```bash
+git clone https://github.com/AmrinShah/user-management-system-nextjs
+cd user-management-syst
+
+2. Install dependencies
 npm install
 
-### 3. Run Prisma migrations
+3. Run Prisma migrations and generate client
 npx prisma generate
 npx prisma migrate dev --name init
+This will create the database and the User table.
 
-### 4. Start the development server
+5. Start the development server
 npm run dev
 
 Then open:
-http://localhost:3000tion
+http://localhost:3000
+
+6.Test the application
 - Go to Add User and create a new user.
 - Verify the user appears in the Dashboard table with correct Name, Email, Role, Created Date.
 - Test Edit and Delete actions.
 
 
-### Edit User
-![Edit User](screenshots/edit-user.png)
