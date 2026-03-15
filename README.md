@@ -80,13 +80,5 @@ http://localhost:3000tion
 - Test Edit and Delete actions.
 
 
-Screenshots of Working Project
-
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
-
-### Add User
-![Add User](screenshots/add-user.png)
-
 ### Edit User
 ![Edit User](screenshots/edit-user.png)
