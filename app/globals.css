@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-white text-slate-900;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+a {
+  @apply text-blue-600 hover:text-blue-700;
+}
+
+[data-next-mark] {
+  display: none !important;
+}
